@@ -15,6 +15,8 @@ Class
 
 [Project Setting]()
 
+Class
+
 * [TipPointer](https://github.com/flashwade03/TestRepo/wiki/TipPointer)
 
   1. [Function](https://github.com/flashwade03/TestRepo/wiki/TipPointer---Functions)
