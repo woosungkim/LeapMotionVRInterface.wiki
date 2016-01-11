@@ -8,7 +8,7 @@
 
 - [Overview]()
 - [Project Setting]()
-- [Switcher Class]()
+- [Switcher Class](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Switcher)
   1. [User Function]()
   2. [Property]()
 
