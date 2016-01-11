@@ -1,6 +1,6 @@
 **Genernal**
 
-- [Home]()
+- [Home](https://github.com/woosungkim/LeapMotionVRInterface/wiki)
 - [Getting Started]()
 - [Licensed]()
 
