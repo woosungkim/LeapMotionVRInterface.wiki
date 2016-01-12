@@ -7,26 +7,26 @@
 **Camera Transition**
 
 - [Overview](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Camera-Transition)
-- [Project Setting]()
+- [Component Setting]()
 - [Switcher Class](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Switcher)
   1. [User Function](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Switcher---Functions)
 
 **Tip Pointer**
 
 - [Overview]()
-- [Project Setting]()
+- [Component Setting]()
 - [User Value Setting]()
 
 **Short Cut**
 
 - [Overview]()
-- [Project Setting]()
+- [Component Setting]()
 - [User Value Setting]()
 
 **Gesture Interface**
 
 - [Overview](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Gesture-Factory)
-- [Project Setting]()
+- [Component Setting]()
 - [Gesture Handler](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Gesture-Factory-Handler)
 - [Gestures](https://github.com/woosungkim/LeapMotionVRInterface/wiki/IGesture)
   1. [Circle_Gesture](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Circle_Gesture)
