@@ -18,7 +18,7 @@ ___
 |[**Vector _endPoint**]()|The end point of detected gesture.|
 |[**Vector _min**]()|Minimum value of user configuration.|
 |[**Vector _max**]()|Maximun value of user configuration.|
-|[**SwipeGesture _swipe_gesture**]()|SwipeGesture object for getting current frame value.|
+|[**SwipeGesture _swipe_gesture**]()|SwipeGesture object for getting current gesture value.|
 |[**int _useDirection**]()|User configuration that user want to check direction.|
 |[**char _useAxis**]()|User configuration that user want to use axis for gesture.|
 <br>
