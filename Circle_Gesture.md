@@ -9,7 +9,7 @@ It is a class that correct this circle gesture of accuracy.<br>
 
 ___
 <br>
-**Memebers**
+**Members**
 
 |Name | Description |
 |:------------- |:------------- |
@@ -26,6 +26,7 @@ ___
 
 |Name | Description |
 |:------------- |:------------- |
+|[**void DoAction()**]()|Virtual script about gesture event handler|
 |[**float GetProgress()**]()|Get progress of gesture in latest frame.|
 |[**int IsClockWise()**]()|Get hand side of gesture.|
 |[**bool SetGestureCondition(int direction, float minProgress)**]()|Set user gesture condition.|
