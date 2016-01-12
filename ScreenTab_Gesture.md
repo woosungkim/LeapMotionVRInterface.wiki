@@ -15,12 +15,11 @@ ___
 
 |Name | Description |
 |:------------- |:------------- |
-|[**ScreenTapGesture _screentap_gesture**]()||
-|[**Controller _leap_controller**]()||
-|[**Vector _direction**]()||
-|[**Vector _position**]()||
-|[**float _maxForwardVelocity**]()||
-|[**float _maxDistance**]()||
+|[**ScreenTapGesture _screentap_gesture**]()|ScreenTapGesture object for getting current gesture value.|
+|[**Vector _direction**]()|The direction of finger tip motion.|
+|[**Vector _position**]()|The position where the gesture is registered.|
+|[**float _maxForwardVelocity**]()|The maximum speed of finger tip.|
+|[**float _maxDistance**]()|The maximum distance of this gesture.|
 <br>
 ___
 <br>
