@@ -18,8 +18,8 @@ ___
 |[**KeyTapGesture _keytab_gesture**]()|KeyTapGesture object for getting current frame value.|
 |[**Vector _direction**]()|The direction of finger tip motion from gesture.|
 |[**Vector _position**]()|The position where the key tap is registered.|
-|[**float _maxDownVelocity**]()|The max speed of finger tip.|
-|[**float _maxDistance**]()|The max value of valid gesture.|
+|[**float _maxDownVelocity**]()|The maximum speed of finger tip.|
+|[**float _maxDistance**]()|The maximum value of valid gesture.|
 <br>
 ___
 <br>
