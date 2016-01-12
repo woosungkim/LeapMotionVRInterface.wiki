@@ -13,14 +13,14 @@ ___
 
 |Name | Description |
 |:------------- |:------------- |
-|[**Vector _direction**]()||
-|[**Vector _startPoint**]()||
-|[**Vector _endPoint**]()||
-|[**Vector _min**]()||
-|[**Vector _max**]()||
-|[**SwipeGesture _swipe_gesture**]()||
-|[**int _useDirection**]()||
-|[**char _useAxis**]()||
+|[**Vector _direction**]()|The value of detected gesture axis.|
+|[**Vector _startPoint**]()|The start point of detected gesture.|
+|[**Vector _endPoint**]()|The end point of detected gesture.|
+|[**Vector _min**]()|Minimum value of user configuration.|
+|[**Vector _max**]()|Maximun value of user configuration.|
+|[**SwipeGesture _swipe_gesture**]()|SwipeGesture object for getting current frame value.|
+|[**int _useDirection**]()|User configuration that user want to check direction.|
+|[**char _useAxis**]()|User configuration that user want to use axis for gesture.|
 <br>
 ___
 <br>
@@ -28,9 +28,11 @@ ___
 
 |Name | Description |
 |:------------- |:------------- |
-|[**float GetProgress()**]()|Get progress of gesture in latest frame.|
-|[**int IsClockWise()**]()|Get hand side of gesture.|
-|[**bool SetGestureCondition(int direction, float minProgress)**]()|Set user gesture condition.|
-|[**bool SetMaxRadius(float radius)**]()|Set maximum value of circle radius.|
-|[**bool SetMaxProgress(float times)**]()|Set maximum value of circle Progress.|
-|[**bool SetMaxArc(float arc)**]()|Set maximun value of circle arc.|
+|[**void DoAction()**]()|Virtual script about gesture event handler|
+|[**int AnyHand()**]()|Get hand side of gesture.|
+|[**Vector GetDirection()**]()|Get direction of detected gesture.|
+|[**bool SetGestureCondition(char axis, int direction)**]()|Set user gesture condition.|
+|[**bool SetGestureCondition(char axis, float max, int direction)**]()|Set user gesture condition.|
+|[**bool SetBoundary(Vector3 boundary)**]()|Set gesture recognition boundary.|
+|[**bool SetMaxVelocity(float velocity)**]()|Set the maximum speed of the hand to be captured. |
+|[**bool SetMaxLength(float length)**]()|Set the maximum length of gesture.|
