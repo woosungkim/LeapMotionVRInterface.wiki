@@ -27,7 +27,7 @@
 
 - [Overview](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Gesture-Factory)
 - [Project Setting]()
-- [User Setting]()
+- [Gesture Handler]()
 - [Gestures]()
   1. [Circle_Gesture]()
   2. [Swipe_Gesture]()
