@@ -15,12 +15,11 @@ ___
 
 |Name | Description |
 |:------------- |:------------- |
-|[**KeyTapGesture _keytab_gesture**]()||
-|[**Controller _leap_controller**]()||
-|[**Vector _direction**]()||
-|[**Vector _position**]()||
-|[**float _maxDownVelocity**]()||
-|[**float _maxDistance**]()||
+|[**KeyTapGesture _keytab_gesture**]()|KeyTapGesture object for getting current frame value.|
+|[**Vector _direction**]()|The direction of finger tip motion from gesture.|
+|[**Vector _position**]()|The position where the key tap is registered.|
+|[**float _maxDownVelocity**]()|The max speed of finger tip.|
+|[**float _maxDistance**]()|The max value of valid gesture.|
 <br>
 ___
 <br>
