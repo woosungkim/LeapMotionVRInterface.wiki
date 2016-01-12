@@ -19,7 +19,7 @@ ___
 |[**Vector _direction**]()|The direction of finger tip motion.|
 |[**Vector _position**]()|The position where the gesture is registered.|
 |[**float _maxForwardVelocity**]()|The maximum speed of finger tip.|
-|[**float _maxDistance**]()|The maximum distance of this gesture.|
+|[**float _maxDistance**]()|The maximum distance of this valid gesture.|
 <br>
 ___
 <br>
