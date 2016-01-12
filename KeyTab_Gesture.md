@@ -2,7 +2,7 @@
 
 [사진 올리기]
 
-Leap Motion provides circle gesture with basic option. Actually, it is not possible to determine the exact gesture value because of sensor error.<br>
+Leap Motion provides Key Tab gesture with basic option. Actually, it is not possible to determine the exact gesture value because of sensor error.<br>
 
 However, in this case , there is no special improvements. The gesture is because they have a screen tab gesture many similarities to belong to a part of the swipe gesture.<br>
 If we provide any improvement, it is determined that the rather may be subject to disadvantages, depending on the user.
