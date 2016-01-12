@@ -1,0 +1,36 @@
+####KeyTab Gesture
+
+[사진 올리기]
+
+Leap Motion provides circle gesture with basic option. Actually, it is not possible to determine the exact gesture value because of sensor error.<br>
+
+However, in this case , there is no special improvements. The gesture is because they have a screen tab gesture many similarities to belong to a part of the swipe gesture.<br>
+If we provide any improvement, it is determined that the rather may be subject to disadvantages, depending on the user.
+
+So, if you want to modify gesture condition, please override method 'CheckGesture()'.
+
+___
+<br>
+**Members**
+
+|Name | Description |
+|:------------- |:------------- |
+|[**KeyTapGesture _keytab_gesture**]()||
+|[**Controller _leap_controller**]()||
+|[**Vector _direction**]()||
+|[**Vector _position**]()||
+|[**float _maxDownVelocity**]()||
+|[**float _maxDistance**]()||
+<br>
+___
+<br>
+**Methods**
+
+|Name | Description |
+|:------------- |:------------- |
+|[**void DoAction()**]()|Virtual script about gesture event handler|
+|[**Vector GetDirection()**]()|Get progress of gesture in latest frame.|
+|[**Vector GetPosition()**]()|Get position of detected gesture.|
+|[**bool SetMaxDownVelocity(float velocity)**]()|Set maximum value of key tab speed.|
+|[**bool SetMaxDistance(float distance)**]()|Set maximum value of gesture maintance distance.|
+
