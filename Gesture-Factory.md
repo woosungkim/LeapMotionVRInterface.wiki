@@ -36,4 +36,4 @@ In order to use the gesture provided by the Leap Motion, use one of the 4 classe
 Or, to use the gesture of your own, you can use the UserGesture class.<br>
 
 Do not forget that the two cases both create a handler class. <br>
-Find out more details at the component settings section.
+Find out more details at the [component setting]() section.
