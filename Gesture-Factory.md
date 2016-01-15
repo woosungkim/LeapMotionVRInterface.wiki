@@ -17,7 +17,13 @@ These interface class has essential members. So, If you want to make your own ge
 
 Also, we provides handler virtual function. This funcion is called in gesture recognition routine, So if you want to make gesture event handler function, just override this function.
 
+Most of the gesture processing related methods , is a virtual function . Accordingly , if required to you and can be re- applied at a low level .
 
-Most of the gesture processing related methods , is a virtual function . Accordingly , if required to you and can be re- applied at a low level .<br>
+In addition, it will provide the UserGesture class template for users who want to use the other gesture logic.
+Users may be to use this class is to override the two methods in UserGesture class.(GestureCondition(), DoAction())
+
 ___
 
+**Class Hierarchy**<br>
+
+All of our Gesture classes and user gesture class imported IGesture interface.
