@@ -19,7 +19,7 @@
 
 **Short Cut**
 
-- [Overview]()
+- [Overview](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Short-Cut)
 - [Component Setting]()
 - [User Value Setting]()
 
