@@ -84,7 +84,7 @@ gesture checking is operated normally.<br>
 The return type of GestureCondition() method is 'bool'. Therefore, I hope the results returned for gesture recognition.<br>![]()<br>
 1)GestureCondition()<br>
 ```
-protected override bool GestureCondition()
+    protected override bool GestureCondition()
     {
         bool result = false;// Result of gesture recognition.
 
@@ -109,7 +109,7 @@ protected override bool GestureCondition()
 <br>
 2)DoAction()<br>
 ```
- protected override void DoAction()
+    protected override void DoAction()
     {
         //base.DoAction();
         if (IsUpward)
@@ -127,7 +127,7 @@ protected override bool GestureCondition()
 **Note : If you want to make handler method outside of DoAction(), please make method and call inside 'DoAction()'**<br><br>
 3)Handler method<br>
 ```
-public void ChangeColor(Color color)
+    public void ChangeColor(Color color)
     {
         obj = GameObject.Find("Cube");//Find the gameobject of handle.
         obj.GetComponent<Renderer>().material.color = color;//Change the color of cube.
