@@ -29,6 +29,6 @@ Use this link below(or the side-bar at the right) to find components what you wa
 |Components|Description|
 |:---|:---|
 |**[Camera Transition](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Camera-Transition)**|Provides function fo change views between AR and VR.|
-|**[Short Cut]()**|Hierarchical item menu short cut.|
-|**[Tip Pointer]()**|Similar with mouse pointer.|
+|**[Short Cut](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Short-Cut)**|Hierarchical item menu short cut.|
+|**[Tip Pointer](https://github.com/woosungkim/LeapMotionVRInterface/wiki/TipPointer)**|Similar with mouse pointer.|
 |**[Gesture Factory](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Gesture-Factory)**|A independant operator of Gesture recognition.|
