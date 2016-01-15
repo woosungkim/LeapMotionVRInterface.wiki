@@ -49,7 +49,8 @@ Please according to the following procedure.
 <br>
 ##### 1. Copy gesture classes from our repository.
 
-[그림 넣기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step1.PNG)<br>
+When you add the related files in asset, you are recommended that you store only the files related to gesture separately.
 <br>
 
 ___
@@ -59,7 +60,7 @@ ___
 If you make a name associated the gameobject's name with gesture it will be helpful.
 The gameobject will serve to recognize and process a gesture.
 
-[그림 넣기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step2.PNG)
 <br>
 
 ___
@@ -68,8 +69,7 @@ ___
 
 **Note : Because UserGesture is inherited 'MonoBehaviour' , on this issue, please do not worry.**<br>
 
- 
-[그림 넣기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step3.PNG)
 <br>
 
 ___
@@ -81,7 +81,7 @@ GestureCondition() method is responsible for checking the operating conditions f
 It always has a routine for operating this method internally within the Update(). If you override only this method,
 gesture checking is operated normally.<br>
 
-The return type of GestureCondition() method is 'bool'. Therefore, I hope the results returned for gesture recognition.<br>![]()<br>
+The return type of GestureCondition() method is 'bool'. Therefore, I hope the results returned for gesture recognition.<br>![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step4.PNG)<br>
 1)GestureCondition()<br>
 ```
     protected override bool GestureCondition()
