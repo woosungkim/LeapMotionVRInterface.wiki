@@ -6,6 +6,8 @@
 
 [Read the get started before dive >]()
 
+**Overview**<br>
+
 Gesture Factory is one of parts of our project, providing several interface with leap motion standard library about gesture.
 In the Unity system, all of game object must have Update routine. If you don't have other object about gesture process, Update routine of game object have logic about gesture process. In other words, All game object is depended on gesture. 
 That is not good application task flow. 
@@ -16,4 +18,6 @@ These interface class has essential members. So, If you want to make your own ge
 Also, we provides handler virtual function. This funcion is called in gesture recognition routine, So if you want to make gesture event handler function, just override this function.
 
 
-Most of the gesture processing related methods , is a virtual function . Accordingly , if required to you and can be re- applied at a low level .
+Most of the gesture processing related methods , is a virtual function . Accordingly , if required to you and can be re- applied at a low level .<br>
+___
+
