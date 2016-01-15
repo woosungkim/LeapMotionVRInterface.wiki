@@ -26,5 +26,14 @@ ___
 
 **Class Hierarchy**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/Gesture%20classes.PNG)
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/Gesture%20classes.PNG)<br>
 All of our Gesture classes and user gesture class imported IGesture interface.
+IGesture interface has several essential members and methods. <br>
+Classes that inherits IGesture is largely divided into two.<br>
+1.Leap Motion Gesture.<br>
+2.User Custom Gesture.<br><br>
+In order to use the gesture provided by the Leap Motion, use one of the 4 classes given.<br>
+Or, to use the gesture of your own, you can use the UserGesture class.<br>
+
+Do not forget that the two cases both create a handler class. <br>
+Find out more details at the component settings section.
