@@ -26,5 +26,5 @@ ___
 
 **Class Hierarchy**<br>
 
-![](LeapMotionVRInterface/Images/Gesture classes.PNG)
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/Gesture%20classes.PNG)
 All of our Gesture classes and user gesture class imported IGesture interface.
