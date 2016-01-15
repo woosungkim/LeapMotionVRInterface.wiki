@@ -13,7 +13,7 @@
 
 **Tip Pointer**
 
-- [Overview]()
+- [Overview](https://github.com/woosungkim/LeapMotionVRInterface/wiki/TipPointer)
 - [Component Setting]()
 - [User Value Setting]()
 
