@@ -6,11 +6,12 @@ To use this component, you should install essential scripts and create gesture g
 If you want to know setting progress, please follow steps below.<br><br>
 ### 4-Basic Gesture
 <br>
+Leap Motion provides 4-basic gesture(Circle, swipe, Keytab, Screentab). 
 ##### 1. Copy gesture classes from our repository.
 
-[그림 넣기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step1.PNG)<br>
+When you add the related files in asset, you are recommended that you store only the files related to gesture separately.
 <br>
-
 ___
 
 ##### 2. Create empty Game Object in your game scene, attach cutsom handler class script.
