@@ -1,7 +1,7 @@
 **Genernal**
 
 - [Home](https://github.com/woosungkim/LeapMotionVRInterface/wiki)
-- [Getting Started]()
+- [Getting Started](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Getting-Started)
 - [Licensed]()
 
 **Camera Transition**
