@@ -6,7 +6,13 @@ To use this component, you should install essential scripts and create gesture g
 If you want to know setting progress, please follow steps below.<br><br>
 ### 4-Basic Gesture
 <br>
-Leap Motion provides 4-basic gesture(Circle, swipe, Keytab, Screentab). 
+Leap Motion provides 4-basic gesture(Circle, swipe, Keytab, Screentab). But those gestures have a low accuracy.<br>
+Gesture Factory we offer was complemented this. It changed the conventional gesture check period to apply conditions divided smaller.<br>
+We provide a number of methods that can change the condition of the gesture. So, if you want to change the condition,
+please call mothods. I'll over in a later section for details of each gesture.<br>
+Fist, let's understand the process you go through in order to use this component.
+Please follow well through the process below.<br>
+
 ##### 1. Copy gesture classes from our repository.
 
 ![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step1.PNG)<br>
@@ -16,29 +22,52 @@ ___
 
 ##### 2. Create empty Game Object in your game scene, attach cutsom handler class script.
 
-[그림 넣기]
+If you make a name associated the gameobject's name with gesture it will be helpful. The gameobject will serve to recognize and process a gesture.
+<br>
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/Gesture%20step2.PNG)<br>
 <br>
 
 ___
 
 ##### 3. In you script editor(example, Visual Studio or mono develop), import a Gesture class what you want to use.
 
-[그림 넣기]
 <br>
-
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/Gesture%20step3.PNG)
+<br>
+**Note : Because each gesture class is inherited 'MonoBehaviour' , on this issue, please do not worry.**<br>
 ___
 
-##### 4. If you want to modify gesture detection condition, call method 'SetGestureCondition()'.
+##### 4. If you want to modify gesture detection condition, call method 'SetGestureCondition()' in 'void Start()' method.
 
-[그림 넣기]
+If you override this method, the conditions are set internally. So, we provide serveral override this method(different conditions). Those methods are contained all gesture classes.
+ 
 <br>
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/Gesture%20step4.PNG)
+<br>
+Let me explain this code below.
+```
+    void Start()
+    {
+        SetGestureCondition(1, 1.0f); // Set rotate direction clockwise, set gesture completion progress '1.0'
+    }
+```
 
 ___
 
 ##### 5. For handle the gesture event, please override method 'DoAction()'.
 
-[그림 넣기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/Gesture%20step5.PNG)
 <br>
+Let me explain this code below.
+```
+    GameObject obj;
+
+    protected override void DoAction()
+    {
+        obj = GameObject.Find("Cube"); // Find object with tag 'Cube'
+        obj.GetComponent<Renderer>().material.color = Color.blue; // Change the color of cube to blue color.
+    }
+```
 ___
 <br>
 
