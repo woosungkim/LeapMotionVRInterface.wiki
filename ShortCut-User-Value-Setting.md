@@ -12,9 +12,9 @@ ShortCut component is composed of 3 setting functions.(ShortCutSetting, ItemSett
 ##### 1. ShortCut Setting
 
 Role of ShortCutSetting object is setting ShortCut UI options.<br>
-![]()
-<br>
-![]()
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCutSetting1.PNG)
+<br><br>
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCutSetting2.PNG)
 <br>
 
 |Name | Description |
@@ -36,7 +36,7 @@ ___
 ##### 2. Item Setting
 
 Role of Item Setting is setting UI option of item.<br>
-![]()
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCutSetting3.PNG)
 <br>
 
 |Name | Description |
@@ -58,7 +58,7 @@ ___
 
 Role of ShortCut Item Setting is setting item's type.<br>
 
-![]()
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCutSetting4.PNG)
 <br>
 
 |Name | Description |
