@@ -25,6 +25,11 @@ These sub game objects are ShortCutSetting, ItemSetting, Item Hierarchy.<br>
 
 ![]()
 <br>
+
+After create objects, please drag these objects to ShorCutController object's option.<br>
+![]()
+<br>
+This is sub objects below.
 ![]()
 <br>
 ![]()
@@ -46,14 +51,25 @@ ___
 
 ##### 4. Add items in the layer which you want to use in your ShortCut object.
 
-In the Layer object, you can add the item objects. These items need script 'ShortCutItem' to setting item configuration.
+In the layer object, you can add the item objects. These items need script 'ShortCutItem' to setting item configuration.
 So please attach this script to item objects. After attach this script, input the name of item object.<br>
 ![]()
 <br>
 
 ___
 
-##### 5. 
+##### 5. Add the action event handler object and script into item objects.
+
+For the event handling, you should add object of event Handler. Please create object, attach to item object.<br>
+![]()
+
+**Important!!**
+Action event script must import class 'EventScript'. And then you must override virtual method.<br>
+This method is handler method.
+
+![]()
+
+
 
 
  
