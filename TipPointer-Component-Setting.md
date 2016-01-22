@@ -21,7 +21,7 @@ ___
 
 ##### 2. Create new empty gameobject, input the 'PointerController'.
 
-We made this component using MVC pattern. So once you add script 'PointerController' in empty object, you can use all the features normally.<br>
+Once you add script 'PointerController' in empty object, you can use all the features normally.<br>
 
 ![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/TipPointer3.PNG)
 <br>
