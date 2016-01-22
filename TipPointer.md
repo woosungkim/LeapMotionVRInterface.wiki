@@ -15,4 +15,4 @@ This component fits the keyboard typing and precise hand control.
 Once, We give the resource and script of Tip Pointer.
 When you use this component, change options little at the code level. You should set options in the Unity Inspector only.
   
-You can choose fingers what you want to use through Tip Pointer inspector.
+You can choose fingers which you want to use through Tip Pointer inspector.
