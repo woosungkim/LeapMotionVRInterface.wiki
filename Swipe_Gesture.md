@@ -9,7 +9,7 @@ It is a class that correct this swipe gesture of accuracy.<br>
 
 ___
 <br>
-**Memebers**
+**Members**
 
 |Name | Description |
 |:------------- |:------------- |
@@ -20,7 +20,6 @@ ___
 |[**Vector _max**]()|Maximun value of user configuration.|
 |[**SwipeGesture _swipe_gesture**]()|SwipeGesture object for getting current gesture value.|
 |[**int _useDirection**]()|User configuration that user want to check direction.|
-|[**char _useAxis**]()|User configuration that user want to use axis for gesture.|
 <br>
 ___
 <br>
