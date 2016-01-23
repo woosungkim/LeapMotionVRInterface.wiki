@@ -80,7 +80,7 @@ ___
 If you make a name associated the gameobject's name with gesture it will be helpful.
 The gameobject will serve to recognize and process a gesture.
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step2.PNG)
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step1.PNG)
 <br>
 
 ___
@@ -89,7 +89,7 @@ ___
 
 **Note : Because UserGesture is inherited 'MonoBehaviour' , on this issue, please do not worry.**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step3.PNG)
+![]()
 <br>
 
 ___
@@ -101,57 +101,16 @@ GestureCondition() method is responsible for checking the operating conditions f
 It always has a routine for operating this method internally within the Update(). If you override only this method,
 gesture checking is operated normally.<br>
 
-The return type of GestureCondition() method is 'bool'. Therefore, I hope the results returned for gesture recognition.<br>![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step4.PNG)<br>
+The return type of GestureCondition() method is 'bool'. Therefore, I hope the results returned for gesture recognition.
+<br>
+![]()<br>
 1)GestureCondition()<br>
-```
-    protected override bool GestureCondition()
-    {
-        bool result = false;// Result of gesture recognition.
-
-        foreach (Hand hand in Hands) // All of hands captured.
-        {
-            if (IsUpward) // This is true, if you look at palm of the above directions.
-            {
-                result = true;
-                break;
-            }
-
-            if (IsGrab) // This is true, if you have a grabbing hand pose.
-            {
-                result = true;
-                break;
-            }
-        }
-
-        return result; //return result of gesture recognition.
-    }
-```
+![]()<br>
 <br>
 2)DoAction()<br>
-```
-    protected override void DoAction()
-    {
-        //base.DoAction();
-        if (IsUpward)
-        {
-            ChangeColor(Color.blue);//Handler method to change cube blue color.
-        }
-
-        if (IsGrab)
-        {
-            ChangeColor(Color.red);//Handler method to change cube red color.
-        }
-
-    }
-```
+![]()
+<br>
 **Note : If you want to make handler method outside of DoAction(), please make method and call inside 'DoAction()'**<br><br>
 3)Handler method<br>
-```
-    public void ChangeColor(Color color)
-    {
-        obj = GameObject.Find("Cube");//Find the gameobject of handle.
-        obj.GetComponent<Renderer>().material.color = color;//Change the color of cube.
-
-    }
-```
+![]()
 <br>
