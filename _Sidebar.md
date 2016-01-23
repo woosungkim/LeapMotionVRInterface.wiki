@@ -33,5 +33,6 @@
   2. [Swipe_Gesture](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Swipe_Gesture)
   3. [KeyTab_Gesture](https://github.com/woosungkim/LeapMotionVRInterface/wiki/KeyTab_Gesture)
   4. [ScreenTab_Gesture](https://github.com/woosungkim/LeapMotionVRInterface/wiki/ScreenTab_Gesture)
-
+  5. [GrabbingHand_Gesture]()
+  6. [FlipHand_Gesture]()
 
