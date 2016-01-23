@@ -15,7 +15,7 @@ Please follow well through the process below.<br>
 
 ##### 1. Copy gesture classes from our repository.
 
-![]()<br>
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step1.PNG)<br>
 When you add the related files in asset, you are recommended that you store only the files related to gesture separately.
 <br>
 ___
@@ -24,7 +24,7 @@ ___
 
 If you make a name associated the gameobject's name with gesture it will be helpful. The gameobject will serve to recognize and process a gesture.
 <br>
-![]()<br>
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureSetting1.PNG)<br>
 <br>
 
 ___
@@ -32,7 +32,7 @@ ___
 ##### 3. In you script editor(example, Visual Studio or mono develop), import a Gesture class what you want to use.
 
 <br>
-![]()
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureSetting2.PNG)
 <br>
 **Note : Because each gesture class is inherited 'MonoBehaviour' , on this issue, please do not worry.**<br>
 ___
@@ -41,14 +41,14 @@ ___
 
 When you import a gesture class, you can use option in Inspector.
 <br>
-![]()
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureSetting3.PNG)
 
 
 ___
 
 ##### 5. For handle the gesture event, please override method 'DoAction()'.
 
-![]()
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureSetting4.PNG)
 <br>
 Let me explain this code below.
 ```
