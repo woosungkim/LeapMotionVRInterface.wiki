@@ -37,20 +37,12 @@ ___
 **Note : Because each gesture class is inherited 'MonoBehaviour' , on this issue, please do not worry.**<br>
 ___
 
-##### 4. If you want to modify gesture detection condition, call method 'SetGestureCondition()' in 'void Start()' method.
+##### 4. In the Unity Inspector, you should modify gesture options.
 
-If you override this method, the conditions are set internally. So, we provide serveral override this method(different conditions). Those methods are contained all gesture classes.
- 
+When you import a gesture class, you can use option in Inspector.
 <br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/Gesture%20step4.PNG)
-<br>
-Let me explain this code below.
-```
-    void Start()
-    {
-        SetGestureCondition(1, 1.0f); // Set rotate direction clockwise, set gesture completion progress '1.0'
-    }
-```
+![]()
+
 
 ___
 
@@ -60,12 +52,10 @@ ___
 <br>
 Let me explain this code below.
 ```
-    GameObject obj;
-
-    protected override void DoAction()
+    public override void DoAction()
     {
-        obj = GameObject.Find("Cube"); // Find object with tag 'Cube'
-        obj.GetComponent<Renderer>().material.color = Color.blue; // Change the color of cube to blue color.
+        GameObject obj = GameObject.Find("Find"); // Find game object to adjust action.
+        obj.GetComponent<Renderer>().material.color = Color.red; // Change color of cube object.
     }
 ```
 ___
@@ -165,4 +155,3 @@ The return type of GestureCondition() method is 'bool'. Therefore, I hope the re
     }
 ```
 <br>
-
