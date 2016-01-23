@@ -1,10 +1,15 @@
-####IGesture
+####Gesture Interfaces
 
 **Interface Class for Gesture recognition**
 
-This class is interface class. If you want to make your own gesture pattern, should implement this class.<br>
+This classes are interface class. If you want to make your own gesture pattern, should implement this class.<br>
 
 ___
+
+##### 1. IGesture.
+
+This interface class is parent class for all gesture classes.<br>
+All gesture classes must import this interfaces.
 
 **Members**
 
