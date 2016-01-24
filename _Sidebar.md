@@ -25,7 +25,6 @@
 - [Overview](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Short-Cut)
 - [Component Setting](https://github.com/woosungkim/LeapMotionVRInterface/wiki/ShortCut-Component-Setting)
 - [User Value Setting](https://github.com/woosungkim/LeapMotionVRInterface/wiki/ShortCut-User-Value-Setting)
-- [Item Action Handler]()
 
 
 **Gesture Interface**
