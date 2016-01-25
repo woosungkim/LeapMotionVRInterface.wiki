@@ -4,7 +4,7 @@
 
 **Let's decorate your Short Cut menu!**
 
-[Read the get started before dive >]()
+[Read the get started before dive >](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Getting-Started)
 
 Let's assume that you are now using the VR content. (for example games.)
 Although has not been set to the current UI, do you need to take any such action if there is a need to select the important options?
