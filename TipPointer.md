@@ -1,6 +1,6 @@
 #Tip Pointer
 
-[사진 넣기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/TipPointerMovie.gif)
 
 **Use finger pointer freely.**
 
