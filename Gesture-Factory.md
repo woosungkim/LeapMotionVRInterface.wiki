@@ -4,7 +4,7 @@
 
 **Create and manage your Leap Motion gesture!.**
 
-[Read the get started before dive >]()
+[Read the get started before dive >](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Getting-Started)
 
 **Overview**<br>
 
