@@ -4,7 +4,7 @@
 
 **Use finger pointer freely.**
 
-[Read the get started before dive >]()
+[Read the get started before dive >](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Getting-Started)
 
 Playing the Unity scene with Leap Motion service, you can feel it was awkward to click items because all part of hand is valid GameObject and incorrect Leap Motion sensor. 
 
