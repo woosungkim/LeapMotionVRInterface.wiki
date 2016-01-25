@@ -1,6 +1,6 @@
 ####Gesture Factory
 
-[여기에다가 사진 올리기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureMovie.gif)
 
 **Create and manage your Leap Motion gesture!.**
 
