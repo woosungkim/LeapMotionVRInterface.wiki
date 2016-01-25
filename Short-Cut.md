@@ -1,6 +1,6 @@
 ###Short Cut
 
-[사진 올리기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCutMovie.gif)
 
 **Let's decorate your Short Cut menu!**
 
