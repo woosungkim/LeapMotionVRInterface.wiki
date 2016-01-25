@@ -4,7 +4,7 @@
 
 **Change camera view AR to VR.**
 
-[Read the get started before dive >]()
+[Read the get started before dive >](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Getting-Started)
 
 During the VR experience, user could feel unconfortable because you could not know real world situation at the same time.
 We think that one of the limitations of VR content. So, we deicided to develop this component.
