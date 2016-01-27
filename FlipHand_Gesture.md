@@ -33,9 +33,10 @@ ______
 |**UsingHand UsingHand**|User setting which user want to use.|
 |**GestureType _gestureType**|This value indicates this object's gesture type.|
 <br>
+
 ___
 <br>
-**Methods**
+**Class Methods**
 
 |Name | Description |
 |:------------- |:------------- |
