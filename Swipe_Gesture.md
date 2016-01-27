@@ -1,6 +1,6 @@
 ####Swipe_Gesture
 
-[사진 올리기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureFactoryEXSwipe.gif.gif)
 
 **Define custom gesture logic.**
 
