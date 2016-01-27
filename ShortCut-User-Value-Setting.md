@@ -40,7 +40,9 @@ Role of ShortCutSetting object is setting ShortCut UI options.<br>
 |**Each Item Degree**|Value of Item object's degree.|
 <br>
 
-**Type Settings2( Item layout type is Stick)**
+**Type Settings2( Item layout type is Stick)**<br>
+
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCut15.PNG)
 
 |Name | Description |
 |:------------- |:------------- |
