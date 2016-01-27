@@ -33,28 +33,8 @@ Role of ShortCutSetting object is setting ShortCut UI options.<br>
 <br>
 ___
 
-##### 2. Item Setting
 
-Role of Item Setting is setting UI option of item.<br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCutSetting3.PNG)
-<br>
-
-|Name | Description |
-|:------------- |:------------- |
-|**Text Font**|Set font of item name text.|
-|**Text Color**|Set text color of item name text.|
-|**Text Size**|Set text size of item name text.|
-|**Cancel Item Label**|Set text of cancel button.|
-|**Background Color**|Set background color of shortcut.|
-|**Focusing Color**|Set color of focusing item.|
-|**Selecting Color**|Set color of item select state.|
-|**Select Speed**|Set speed item select speed. |
-|**Focus Start**|Relative distance which TipPointer can accept items.<br> The higher the value, the smaller the distance.|
- 
-<br>
-___
-
-##### 3. ShortCut Item Setting
+##### 2. ShortCut Item Setting
 
 Role of ShortCut Item Setting is setting item's type.<br>
 
