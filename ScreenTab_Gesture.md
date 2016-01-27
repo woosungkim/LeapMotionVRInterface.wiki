@@ -1,6 +1,6 @@
 ####ScreenTab_Gesture
 
-[사진 올리기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureFactoryEXScreenTab.gif.gif)
 
 Leap Motion provides Screen Tab gesture with basic option. Actually, it is not possible to determine the exact gesture value because of sensor error.<br>
 
