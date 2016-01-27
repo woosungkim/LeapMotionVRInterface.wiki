@@ -1,6 +1,6 @@
 ###GrabbingHand_Gesture
 
-[사진 올리기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureFactoryEXGrabbingHand.gif.gif)
 
 **Use your grabbing hand.**
 
