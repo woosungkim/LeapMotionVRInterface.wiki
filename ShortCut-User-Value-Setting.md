@@ -84,9 +84,31 @@ ___
 
 Role of ShortCut Item Setting is setting item's type.<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCutSetting4.PNG)
+**Normal Button**<br>
+
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCut7.PNG)
 <br>
 
 |Name | Description |
 |:------------- |:------------- |
-|**Item Type**|Set a Item Type.<br>Parent is a item which have another item layer.<br>Normal Button is a button item.|
+|**Label**|Text of Item.|
+|**Text Alignment**|Text of Item's text alignment option.|
+|**Text Rotation**|Direction of Text of Item text.|
+|**Item Type**|Type of Item object.|
+|**Handler Object**|Using handler object.|
+|**Action Execute Type**|Frequency option of handler method call. |
+<br>
+
+**Parent Item**<br>
+
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCut10.PNG)
+<br>
+
+|Name | Description |
+|:------------- |:------------- |
+|**Label**|Text of Item.|
+|**Text Alignment**|Text of Item's text alignment option.|
+|**Text Rotation**|Direction of Text of Item text.|
+|**Item Type**|Type of Item object.|
+|**Cancel Item Label**|Text of cancel Item object.|
+<br>
