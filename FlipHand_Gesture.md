@@ -1,6 +1,6 @@
 ###FlipHand_Gesture
 
-[사진 올리기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureFactoryEXFlipHand.gif.gif)
 
 **Use easy hand gesture!**
 
