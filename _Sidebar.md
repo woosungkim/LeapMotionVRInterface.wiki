@@ -32,7 +32,7 @@
 - [Overview](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Gesture-Factory)
 - [Component Setting](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Gesture-Factory-Component-Setting)
 - [Gesture Handler](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Gesture-Factory-Handler)
-- [Gestures](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Gesture-Interfaces)
+- [Gesture Classes](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Gesture-Interfaces)
   1. [Circle_Gesture](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Circle_Gesture)
   2. [Swipe_Gesture](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Swipe_Gesture)
   3. [KeyTab_Gesture](https://github.com/woosungkim/LeapMotionVRInterface/wiki/KeyTab_Gesture)
