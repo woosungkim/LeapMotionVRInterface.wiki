@@ -1,6 +1,6 @@
 ####KeyTab Gesture
 
-[사진 올리기]
+![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureFactoryEXKeyTab.gif.gif)
 
 Leap Motion provides Key Tab gesture with basic option. Actually, it is not possible to determine the exact gesture value because of sensor error.<br>
 
