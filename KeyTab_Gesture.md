@@ -25,7 +25,7 @@ ___
 
 ___
 <br>
-**Members**
+**Class Members**
 
 |Name | Description |
 |:------------- |:------------- |
@@ -37,7 +37,7 @@ ___
 <br>
 ___
 <br>
-**Methods**
+**Class Methods**
 
 |Name | Description |
 |:------------- |:------------- |
