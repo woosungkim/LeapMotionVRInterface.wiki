@@ -9,7 +9,6 @@ We provide complex and suprised functions with simple user options.
 This project is still in develop progress.. If you want to join our projects, please get in contact with me.<br>
 
 This project is open-source, and is available for use by every open-source developers.<br>
-If you check [license details](), please review license page. 
 
 ___
 
