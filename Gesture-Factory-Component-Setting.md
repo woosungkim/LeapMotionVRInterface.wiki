@@ -15,7 +15,7 @@ Please follow well through the process below.<br>
 
 ##### 1. Copy gesture classes from our repository.
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureFactorySetting.PNG)<br>
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureFactorySetting.PNG)<br>
 When you add the related files in asset, you are recommended that you store only the files related to gesture separately.
 <br>
 ___
@@ -24,7 +24,7 @@ ___
 
 If you make a name associated the gameobject's name with gesture it will be helpful. The gameobject will serve to recognize and process a gesture.
 <br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureSetting1.PNG)<br>
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureSetting1.PNG)<br>
 <br>
 
 ___
@@ -32,7 +32,7 @@ ___
 ##### 3. In you script editor(example, Visual Studio or mono develop), import a Gesture class what you want to use.
 
 <br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureSetting2.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureSetting2.PNG)
 <br>
 **Note : Because each gesture class is inherited 'MonoBehaviour' , on this issue, please do not worry.**<br>
 ___
@@ -41,14 +41,14 @@ ___
 
 When you import a gesture class, you can use option in Inspector.
 <br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureSetting3.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureSetting3.PNG)
 
 
 ___
 
 ##### 5. For handle the gesture event, please override method 'DoAction()'.
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureSetting4.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureSetting4.PNG)
 <br>
 Let me explain this code below.
 ```
@@ -69,7 +69,7 @@ Please according to the following procedure.
 <br>
 ##### 1. Copy gesture classes from our repository.
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureFactorySetting.PNG)<br>
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureFactorySetting.PNG)<br>
 When you add the related files in asset, you are recommended that you store only the files related to gesture separately.
 <br>
 
@@ -80,7 +80,7 @@ ___
 If you make a name associated the gameobject's name with gesture it will be helpful.
 The gameobject will serve to recognize and process a gesture.
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step1.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/UserGesture%20step1.PNG)
 <br>
 
 ___
@@ -89,7 +89,7 @@ ___
 
 **Note : Because UserGesture is inherited 'MonoBehaviour' , on this issue, please do not worry.**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step2.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/UserGesture%20step2.PNG)
 <br>
 
 ___
@@ -103,14 +103,14 @@ gesture checking is operated normally.<br>
 
 The return type of GestureCondition() method is 'bool'. Therefore, I hope the results returned for gesture recognition.
 <br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step6.PNG)<br>
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/UserGesture%20step6.PNG)<br>
 1)GestureCondition()<br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step3.PNG)<br>
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/UserGesture%20step3.PNG)<br>
 <br>
 2)DoAction()<br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step4.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/UserGesture%20step4.PNG)
 <br>
 **Note : If you want to make handler method outside of DoAction(), please make method and call inside 'DoAction()'**<br><br>
 3)Handler method<br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/UserGesture%20step5.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/UserGesture%20step5.PNG)
 <br>
