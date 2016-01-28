@@ -1,6 +1,6 @@
 ####Swipe_Gesture
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureFactoryEXSwipe.gif.gif)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureFactoryEXSwipe.gif.gif)
 
 **Define custom gesture logic.**
 
@@ -11,7 +11,7 @@ ___
 
 **User Options**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureClassesEx02.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureClassesEx02.PNG)
 <br><br>
 
 |Name | Description |
