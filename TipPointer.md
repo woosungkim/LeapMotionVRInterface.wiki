@@ -1,6 +1,6 @@
 #Tip Pointer
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/TipPointerMovie.gif)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/TipPointerMovie.gif)
 
 **Use finger pointer freely.**
 
