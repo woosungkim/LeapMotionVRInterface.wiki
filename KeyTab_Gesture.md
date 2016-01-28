@@ -1,6 +1,6 @@
 ####KeyTab Gesture
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureFactoryEXKeyTab.gif.gif)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureFactoryEXKeyTab.gif.gif)
 
 Leap Motion provides Key Tab gesture with basic option. Actually, it is not possible to determine the exact gesture value because of sensor error.<br>
 
@@ -13,7 +13,7 @@ ___
 
 **User Options**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureClassesEx03.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureClassesEx03.PNG)
 <br><br>
 
 |Name | Description |
