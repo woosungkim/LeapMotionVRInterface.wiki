@@ -13,9 +13,9 @@ Please follow well through the process below.<br>
 TipPointer and ShortCut are sort of GUI component. So, these components has many factors other than simple scripts.
 Those factors are contained in our repository, please copy all the user asset.<br>
 <br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/TipPointer1.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/TipPointer1.PNG)
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/TipPointer2.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/TipPointer2.PNG)
 <br>
 ___
 
@@ -23,7 +23,7 @@ ___
 
 Once you add script 'PointerController' in empty object, you can use all the features normally.<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/TipPointer3.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/TipPointer3.PNG)
 <br>
 
 ___
@@ -33,7 +33,7 @@ ___
 The role of this object is to set the option of TipPointer. <br>
 This object is included are attributes of the pointer itself be user.<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/TipPointer4.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/TipPointer4.PNG)
 <br>
 
 ___
@@ -45,5 +45,5 @@ TipPointer component needs two object for option setting and position setting.
 'PointerSetting' and 'Main Camera' solve them.<br>
 So, drag 'PointerSetting' object and 'Main Camera' game object in Controller object.<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/TipPointer5.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/TipPointer5.PNG)
 <br>
