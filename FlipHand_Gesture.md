@@ -1,6 +1,6 @@
 ###FlipHand_Gesture
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureFactoryEXFlipHand.gif.gif)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureFactoryEXFlipHand.gif.gif)
 
 **Use easy hand gesture!**
 
@@ -11,7 +11,7 @@ ___
 
 **User Options**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureClassesEx06.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureClassesEx06.PNG)
 <br><br>
 
 |Name | Description |
