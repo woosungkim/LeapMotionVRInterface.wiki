@@ -58,5 +58,6 @@ In this class, you can call two method.<br>
 
 |Name | Description |
 |:------------- |:------------- |
+|**Switcher getInstance()**|Call the Swithcer instance(singleton pattern).|
 |**void switchCameraToVR()**|This function converts the VR in AR.|
 |**void switchCameraToAR()**|This function converts the AR in VR.|
