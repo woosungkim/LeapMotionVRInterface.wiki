@@ -1,6 +1,6 @@
 ####Circle_Gesture
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureFactoryEXCircle.gif)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureFactoryEXCircle.gif)
 
 **Define custom gesture logic.**
 
@@ -11,7 +11,7 @@ ___
 
 **User Options**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureClassesEx01.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureClassesEx01.PNG)
 <br><br>
 
 |Name | Description |
