@@ -1,12 +1,60 @@
 ###Component Setting
 
-[Read the get started before dive >]()
+[Read the get started before dive >](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Getting-Started)
 
 All you need to know in order to use this component are three element.
-These things must necessarily be included in the internal gamescene because these things are the minimum elements to use this component.
+These things must necessarily be included in the internal game scene because these things are the minimum elements to use this component.<br>
+
+We provide a completed Game Scene. This game scene's name is CT_Example. If you open this scene, you can show Camera Transition component.<br>
+If you want to customize with this component, you can take game objects in scene.<br>
+
+For understanding this component, please check sub game object in the game scene below.<br>
+
 <br>
 ___
 
 ####1. LM_HMDCamera
 
+![]()
+<br><br>
 
+This is main camera module. This is essential element for Camera Transition.<br>
+This camera object is kind of Card Board camera.<br>
+
+___
+
+####2. Switcher
+
+![]()
+<br><br>
+
+Role of this game object is only change camera view between AR and VR mode.<br>
+This object have another object of camera device.<br>
+Before start to use this game scene, please set option 'Target' to Main Camera.<br>
+
+___
+
+####3.Gesture
+
+```
+public class CameraTransitionHandlerAR : Swipe_Gesture {
+
+    Switcher switcher;
+
+    public override void DoAction()
+    {
+        switcher = Switcher.GetInstance(); // Find Switcher instance.
+        switcher.switchCameraToAR(); Change view to AR.
+    }
+}
+```
+
+This is a gesture event handler method. For handling switcher class, you should get Switcher class's instance.
+We make Switcher class using singleton pattern. So, if you call Switcher::GetInstance(), you can get instance.
+
+In this class, you can call two method.<br>
+
+|Name | Description |
+|:------------- |:------------- |
+|**void switchCameraToVR()**|This function converts the VR in AR.|
+|**void switchCameraToAR()**|This function converts the AR in VR.|
