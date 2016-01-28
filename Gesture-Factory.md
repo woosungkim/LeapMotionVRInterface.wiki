@@ -1,6 +1,6 @@
 ####Gesture Factory
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureMovie.gif)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureMovie.gif)
 
 **Create and manage your Leap Motion gesture!.**
 
@@ -26,7 +26,7 @@ ___
 
 **Class Hierarchy**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/Gesture%20classes.PNG)<br>
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/Gesture%20classes.PNG)<br>
 All of our Gesture classes and user gesture class imported IGesture interface.
 IGesture interface has several essential members and methods. <br>
 Classes that inherits IGesture is largely divided into two.<br>
