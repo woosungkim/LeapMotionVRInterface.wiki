@@ -1,6 +1,6 @@
 ###Short Cut
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCutMovie.gif)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/ShortCutMovie.gif)
 
 **Let's decorate your Short Cut menu!**
 
