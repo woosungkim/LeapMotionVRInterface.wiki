@@ -1,6 +1,6 @@
 ###GrabbingHand_Gesture
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureFactoryEXGrabbingHand.gif.gif)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureFactoryEXGrabbingHand.gif.gif)
 
 **Use your grabbing hand.**
 
@@ -13,7 +13,7 @@ ___
 
 **User Options**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/GestureClassesEx05.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/GestureClassesEx05.PNG)
 <br><br>
 
 |Name | Description |
