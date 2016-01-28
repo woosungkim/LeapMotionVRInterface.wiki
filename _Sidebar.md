@@ -8,9 +8,6 @@
 
 - [Overview](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Camera-Transition)
 - [Component Setting](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Camera-Transition-Component-Setting)
-- [Switcher Class](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Switcher)
-  1. [User Function](https://github.com/woosungkim/LeapMotionVRInterface/wiki/Switcher---Functions)
-
 
 **Tip Pointer**
 
