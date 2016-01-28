@@ -12,9 +12,9 @@ ShortCut component is composed of 2 setting functions.(ShortCutSetting, ShortCut
 ##### 1. ShortCut Setting
 
 Role of ShortCutSetting object is setting ShortCut UI options.<br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCut4.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/ShortCut4.PNG)
 <br><br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCut4-2.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/ShortCut4-2.PNG)
 <br>
 
 **Layout Settings**
@@ -30,7 +30,7 @@ Role of ShortCutSetting object is setting ShortCut UI options.<br>
 
 **Type Settings1( Item layout type is Arc)**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCut14.PNG)<br>
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/ShortCut14.PNG)<br>
 
 |Name | Description |
 |:------------- |:------------- |
@@ -42,7 +42,7 @@ Role of ShortCutSetting object is setting ShortCut UI options.<br>
 
 **Type Settings2( Item layout type is Stick)**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCut15.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/ShortCut15.PNG)
 
 |Name | Description |
 |:------------- |:------------- |
@@ -88,7 +88,7 @@ Role of ShortCut Item Setting is setting item's type.<br>
 
 **Normal Button**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCut7.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/ShortCut7.PNG)
 <br>
 
 |Name | Description |
@@ -103,7 +103,7 @@ Role of ShortCut Item Setting is setting item's type.<br>
 
 **Parent Item**<br>
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShortCut10.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/ShortCut10.PNG)
 <br>
 
 |Name | Description |
