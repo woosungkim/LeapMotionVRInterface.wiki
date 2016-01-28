@@ -1,6 +1,6 @@
 ###Class Member
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/ShorCutMemberEx.gif)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/ShorCutMemberEx.gif)
 <br>
 To control this component, maybe you need severl class members(variable, method).<br>
 So, we provide public class members.<br>
