@@ -1,7 +1,7 @@
 ###User Value Setting
 
 For your convenience, using the compnents we offer a few features.<br><br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/TipPointerSetting1.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/TipPointerSetting1.PNG)
 ___
 <br>
 #####Options
@@ -21,6 +21,6 @@ ___
 <br>
 #####Application Example
 
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/TipPointerSetting2.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/TipPointerSetting2.PNG)
 <br>
-![](https://raw.githubusercontent.com/woosungkim/LeapMotionVRInterface/master/Images/TipPointerSetting3.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/TipPointerSetting3.PNG)
