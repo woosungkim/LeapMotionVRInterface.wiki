@@ -45,17 +45,34 @@ ___
 ####3.Gesture
 
 ```
-public class CameraTransitionHandlerAR : Swipe_Gesture {
+public class CameraTransitionHandlerVRInf : GrabbingHand_Gesture {
 
-    Switcher switcher;
+    SwitcherInfaredCamera switcher;
 
     public override void DoAction()
     {
-        switcher = Switcher.GetInstance(); // Find Switcher instance.
-        switcher.switchCameraToAR(); Change view to AR.
+        switcher = SwitcherInfaredCamera.GetInstance();
+        switcher.switchCameraToVR();
     }
 }
 ```
+This is infrared Camera mode's event handler script.
+<br><br>
+
+```
+public class CameraTransitionHandlerAR : GrabbingHand_Gesture {
+
+    SwitcherHDCamera switcher;
+
+    public override void DoAction()
+    {
+        switcher = SwitcherHDCamera.GetInstance();
+        switcher.switchCameraToAR();
+    }
+}
+```
+This is HDCamera mode's event handler script.
+<br><br>
 
 This is a gesture event handler method. For handling switcher class, you should get Switcher class's instance.
 We make Switcher class using singleton pattern. So, if you call Switcher::GetInstance(), you can get instance.
