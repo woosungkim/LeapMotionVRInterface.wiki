@@ -14,7 +14,13 @@ We think that one of the limitations of VR content. So, we deicided to develop t
 
 If with this, by using the VR content, and you can check to the external circumstances. Moreover, when using this, you can develop new content was further developed than those of the prior content.
 
-Basically, we are able to provide one of the completed game scene and gesture handler.
+In our project, A number of camera view is two.
+First mode is infrared Camera. This camera view is composed by Leap Motion sensor.
+This mode is more fast than the other mode because this is processed by Leap Motion processor.
+
+The other mode is HDCamera mode. This camera view is composed by webcam device(include mobile phone).
+
+Basically, We include two example scene abount 'Camera Transition'. So you can choice mode what you want to use.
 You will be able to use that it was given, if you want to change can be modified to refer to the wiki.
 
 
