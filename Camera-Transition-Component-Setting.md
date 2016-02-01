@@ -47,7 +47,7 @@ ___
 ```
 public class CameraTransitionHandlerVRInf : GrabbingHand_Gesture {
 
-    SwitcherInfaredCamera switcher;
+    SwitcherInfraredCamera switcher;
 
     public override void DoAction()
     {
