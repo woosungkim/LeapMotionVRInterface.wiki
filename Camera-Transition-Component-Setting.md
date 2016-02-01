@@ -27,7 +27,13 @@ ___
 
 ####2. Switcher
 
-![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/CameraTransition2.PNG)
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/CameraTransition2-1.PNG)
+<br>
+HDCamera mode inspector.
+<br><br>
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/CameraTransition2-2.PNG)
+<br>
+Infrared Camera mode inspector.
 <br><br>
 
 Role of this game object is only change camera view between AR and VR mode.<br>
