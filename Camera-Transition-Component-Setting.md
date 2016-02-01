@@ -51,7 +51,7 @@ public class CameraTransitionHandlerVRInf : GrabbingHand_Gesture {
 
     public override void DoAction()
     {
-        switcher = SwitcherInfaredCamera.GetInstance();
+        switcher = SwitcherInfraredCamera.GetInstance();
         switcher.switchCameraToVR();
     }
 }
