@@ -26,7 +26,7 @@ ___
 
 **Class Hierarchy**<br>
 
-![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/Gesture%20classes.PNG)<br>
+![](https://raw.githubusercontent.com/flashwade03/Images/master/Images/Gesture%20classes3.PNG)<br>
 All of our Gesture classes and user gesture class imported IGesture interface.
 IGesture interface has several essential members and methods. <br>
 Classes that inherits IGesture is largely divided into two.<br>
